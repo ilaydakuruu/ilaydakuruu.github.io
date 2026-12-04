@@ -12,4 +12,4 @@ In my opinion, many people think that more RAM always means a faster computer, b
 
 Sources: [Random-access memory (Wikipedia)](https://en.wikipedia.org/wiki/Random-access_memory) · [Virtual memory (Wikipedia)](https://en.wikipedia.org/wiki/Virtual_memory)
 
-*How I used AI: I asked an AI tool to write a first draft, then I checked it and changed it to match my own experience.*
+*How I used AI: I used AI to check my grammar, improve my vocabulary, and correct my sentence structures. The ideas and the first draft are my own.*
