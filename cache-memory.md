@@ -1,9 +1,9 @@
-
 ---
 layout: page
 title: Cache Memory
 permalink: /cache-memory.html
 ---
+
 # Cache Memory
 
 ## 1. What is Cache Memory?
@@ -56,39 +56,38 @@ Modern processors generally use three main levels of cache memory.
 - Usually slower than L1 and L2.
 - Often shared between multiple CPU cores.
 
-| Cache Level | Speed | Size |
-|---|---|---|
-| L1 | Fastest | Smallest |
-| L2 | Medium | Medium |
-| L3 | Slower | Largest |
+| Cache Level | Speed   | Size     |
+| ----------- | ------- | -------- |
+| L1          | Fastest | Smallest |
+| L2          | Medium  | Medium   |
+| L3          | Slower  | Largest  |
 
-## 5. Cache Hit and Cache Miss
+## 5. Advantages and Disadvantages
 
-**Cache Hit:** When the CPU finds the requested data in the cache memory.
-
-**Cache Miss:** When the requested data cannot be found in the cache memory.
-
-A high cache hit rate generally means better performance because the CPU can access data without frequently waiting for RAM.
-
-## 6. Advantages of Cache Memory
+**Advantages:**
 
 - Faster data access.
 - Improved CPU performance.
-- Reduced average memory access time.
 - Less frequent access to RAM.
 
-## 7. Disadvantages of Cache Memory
+**Disadvantages:**
 
 - More expensive than RAM per unit of storage.
 - Has limited storage capacity.
 - Its design increases processor complexity.
 
-## 8. Conclusion
+## 6. Conclusion
 
-Cache memory is an important part of modern computer systems. It improves processor performance by storing frequently used data close to the CPU.
+Cache memory is an important part of modern computer systems. It improves processor performance by storing frequently used data close to the CPU. Without cache memory, processors would spend more time waiting for data from RAM.
 
-Without cache memory, processors would spend more time waiting for data from RAM.
+## My Presentation
 
----
+[Download my slides (PDF)](/cache-memory-presentation.pdf)
+
+## Sources
+
+1. Ulrich Drepper, [What Every Programmer Should Know About Memory](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf), 2007.
+2. Wikipedia, [CPU cache](https://en.wikipedia.org/wiki/CPU_cache).
+3. Hennessy & Patterson, *Computer Architecture: A Quantitative Approach*.
 
 *Thank you for visiting my Cache Memory page!*
